@@ -6,6 +6,10 @@ public class Calculator {
         return a + b;
     }
 
+    public int score(int x) {
+        return x * 5 + 9;
+    }    
+
     public int subtract(int a, int b) {
         return a - b;
     }
