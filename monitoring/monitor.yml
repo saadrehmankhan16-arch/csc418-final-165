@@ -6,7 +6,7 @@
     scrape_interval: 15s
     node_target: localhost:9100
     app_target: localhost:8165
-    cpu_threshold: 70   # exam paper wali apni value likho
+    cpu_threshold: 65
 
   tasks:
     - name: Create users
